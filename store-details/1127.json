@@ -13,7 +13,7 @@
   "Distance": null,
   "Phone": "02 8785 3615",
   "GMTZone": "11:0",
-  "IsOpen": true,
+  "IsOpen": false,
   "PartnerUrl": null,
   "TradingHours": [
     {
@@ -111,8 +111,8 @@
         },
         {
           "Day": "Friday",
-          "OpenHour": "8:00 AM - 9:00 PM",
-          "TradingHourForDisplay": "Fri: 0800-2100"
+          "OpenHour": "8:00 AM - 8:00 PM",
+          "TradingHourForDisplay": "Fri: 0800-2000"
         },
         {
           "Day": "Saturday",

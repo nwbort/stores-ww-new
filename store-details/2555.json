@@ -18,8 +18,8 @@
   "TradingHours": [
     {
       "Day": "Today",
-      "OpenHour": "9:00 AM - 6:00 PM",
-      "TradingHourForDisplay": "Sun: 0900-1800"
+      "OpenHour": "8:00 AM - 6:00 PM",
+      "TradingHourForDisplay": "Sun: 0800-1800"
     },
     {
       "Day": "Tomorrow",
@@ -60,6 +60,7 @@
   "Facilities": [
     "Direct to boot - drive through",
     "Pick up",
+    "Scan&Go Trolley",
     "Seafood",
     "WiFi"
   ],

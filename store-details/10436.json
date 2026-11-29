@@ -66,6 +66,7 @@
     "Fuel-UnleadedPetrol",
     "General-BBQGasAvailable",
     "General-DisabledToilet",
+    "General-TwentyFourHourOutdoor",
     "Pay-AmpolCardaccepted",
     "Pay-FuelPay",
     "Rewards-Everyday Rewards",
@@ -105,7 +106,8 @@
       "CategoryLabel": "Store services",
       "Facilities": [
         "BBQ Gas Available",
-        "Disabled Toilet"
+        "Disabled Toilet",
+        "Twenty Four Hour Outdoor Payment"
       ]
     }
   ],

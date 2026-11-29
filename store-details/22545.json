@@ -63,6 +63,7 @@
     "Fuel-PremiumDieselA",
     "Fuel-UnleadedPetrol",
     "General-BBQGasAvailable",
+    "General-TwentyFourHourOutdoor",
     "Pay-AmpolCardaccepted",
     "Pay-FuelPay",
     "Rewards-Everyday Rewards",
@@ -99,7 +100,8 @@
       "Category": "General",
       "CategoryLabel": "Store services",
       "Facilities": [
-        "BBQ Gas Available"
+        "BBQ Gas Available",
+        "Twenty Four Hour Outdoor Payment"
       ]
     }
   ],

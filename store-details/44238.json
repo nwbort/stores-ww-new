@@ -65,6 +65,7 @@
     "General-ATM",
     "General-BBQGasAvailable",
     "General-DisabledToilet",
+    "General-TwentyFourHourOutdoor",
     "Pay-AmpolCardaccepted",
     "Pay-FuelPay",
     "Rewards-Everyday Rewards",
@@ -103,7 +104,8 @@
       "Facilities": [
         "ATM",
         "BBQ Gas Available",
-        "Disabled Toilet"
+        "Disabled Toilet",
+        "Twenty Four Hour Outdoor Payment"
       ]
     }
   ],

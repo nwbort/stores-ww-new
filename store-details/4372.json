@@ -48,13 +48,13 @@
     },
     {
       "Day": "Saturday",
-      "OpenHour": "8:00 AM - 5:00 PM",
-      "TradingHourForDisplay": "Sat: 0800-1700"
+      "OpenHour": "8:00 AM - 6:00 PM",
+      "TradingHourForDisplay": "Sat: 0800-1800"
     },
     {
       "Day": "Sunday",
-      "OpenHour": "11:00 AM - 5:00 PM",
-      "TradingHourForDisplay": "Sun: 1100-1700"
+      "OpenHour": "8:00 AM - 6:00 PM",
+      "TradingHourForDisplay": "Sun: 0800-1800"
     }
   ],
   "Facilities": [

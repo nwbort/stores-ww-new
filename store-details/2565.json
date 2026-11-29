@@ -18,8 +18,8 @@
   "TradingHours": [
     {
       "Day": "Today",
-      "OpenHour": "Closed",
-      "TradingHourForDisplay": "Sun: Closed"
+      "OpenHour": "9:00 AM - 6:00 PM",
+      "TradingHourForDisplay": "Sun: 0900-1800"
     },
     {
       "Day": "Tomorrow",
@@ -86,8 +86,8 @@
       "TradingHours": [
         {
           "Day": "Today",
-          "OpenHour": "Closed",
-          "TradingHourForDisplay": "Sun: Closed"
+          "OpenHour": "10:00 AM - 4:00 PM",
+          "TradingHourForDisplay": "Sun: 1000-1600"
         },
         {
           "Day": "Tomorrow",
@@ -121,8 +121,8 @@
         },
         {
           "Day": "Sunday",
-          "OpenHour": "Closed",
-          "TradingHourForDisplay": "Sun: Closed"
+          "OpenHour": "9:00 AM - 5:00 PM",
+          "TradingHourForDisplay": "Sun: 0900-1700"
         }
       ],
       "Facilities": [

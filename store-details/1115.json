@@ -13,7 +13,7 @@
   "Distance": null,
   "Phone": "02 9652 4025",
   "GMTZone": "11:0",
-  "IsOpen": true,
+  "IsOpen": false,
   "PartnerUrl": null,
   "TradingHours": [
     {

@@ -13,13 +13,13 @@
   "Distance": null,
   "Phone": "07 3513 4441",
   "GMTZone": "10:0",
-  "IsOpen": true,
+  "IsOpen": false,
   "PartnerUrl": null,
   "TradingHours": [
     {
       "Day": "Today",
-      "OpenHour": "7:00 AM - 9:00 PM",
-      "TradingHourForDisplay": "Sun: 0700-2100"
+      "OpenHour": "8:00 AM - 6:00 PM",
+      "TradingHourForDisplay": "Sun: 0800-1800"
     },
     {
       "Day": "Tomorrow",

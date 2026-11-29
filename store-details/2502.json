@@ -18,8 +18,8 @@
   "TradingHours": [
     {
       "Day": "Today",
-      "OpenHour": "9:00 AM - 6:00 PM",
-      "TradingHourForDisplay": "Sun: 0900-1800"
+      "OpenHour": "8:00 AM - 6:00 PM",
+      "TradingHourForDisplay": "Sun: 0800-1800"
     },
     {
       "Day": "Tomorrow",
@@ -62,6 +62,7 @@
     "Instore Bakery",
     "Pick up",
     "Quiet Hour: Mon-Thurs 10:30am",
+    "Scan&Go Trolley",
     "Seafood",
     "WiFi"
   ],

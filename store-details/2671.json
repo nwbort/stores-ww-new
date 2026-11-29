@@ -1,7 +1,7 @@
 {
   "Division": "SUPERMARKETS",
   "StoreNo": "2671",
-  "Name": "New - Ferny Grove",
+  "Name": "Ferny Grove",
   "AddressLine1": "47A Conavalla St",
   "AddressLine2": null,
   "Suburb": "Ferny Grove",
@@ -18,8 +18,8 @@
   "TradingHours": [
     {
       "Day": "Today",
-      "OpenHour": "9:00 AM - 6:00 PM",
-      "TradingHourForDisplay": "Sun: 0900-1800"
+      "OpenHour": "8:00 AM - 6:00 PM",
+      "TradingHourForDisplay": "Sun: 0800-1800"
     },
     {
       "Day": "Tomorrow",
@@ -61,6 +61,7 @@
     "Direct to boot",
     "Instore Bakery",
     "Pick up",
+    "Scan&Go Trolley",
     "Seafood",
     "Sushi Bar",
     "WiFi"

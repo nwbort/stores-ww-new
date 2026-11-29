@@ -65,6 +65,7 @@
     "Fuel-UnleadedPetrol",
     "General-ATM",
     "General-BBQGasAvailable",
+    "General-TwentyFourHourOutdoor",
     "Pay-AmpolCardaccepted",
     "Pay-FuelPay",
     "Rewards-Everyday Rewards",
@@ -103,7 +104,8 @@
       "CategoryLabel": "Store services",
       "Facilities": [
         "ATM",
-        "BBQ Gas Available"
+        "BBQ Gas Available",
+        "Twenty Four Hour Outdoor Payment"
       ]
     }
   ],

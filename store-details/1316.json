@@ -13,7 +13,7 @@
   "Distance": null,
   "Phone": "02 4902 2726",
   "GMTZone": "11:0",
-  "IsOpen": true,
+  "IsOpen": false,
   "PartnerUrl": null,
   "TradingHours": [
     {
@@ -109,8 +109,8 @@
         },
         {
           "Day": "Friday",
-          "OpenHour": "8:30 AM - 9:00 PM",
-          "TradingHourForDisplay": "Fri: 0830-2100"
+          "OpenHour": "8:30 AM - 7:00 PM",
+          "TradingHourForDisplay": "Fri: 0830-1900"
         },
         {
           "Day": "Saturday",
