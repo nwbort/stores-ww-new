@@ -121,8 +121,8 @@
         },
         {
           "Day": "Sunday",
-          "OpenHour": "9:00 AM - 7:00 PM",
-          "TradingHourForDisplay": "Sun: 0900-1900"
+          "OpenHour": "9:00 PM - 7:00 PM",
+          "TradingHourForDisplay": "Sun: 2100-1900"
         }
       ],
       "Facilities": [

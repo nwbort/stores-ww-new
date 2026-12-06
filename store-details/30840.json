@@ -59,9 +59,9 @@
   ],
   "Facilities": [
     "Fuel-AdBlue",
-    "Fuel-Diesel",
     "Fuel-Premium95A",
     "Fuel-Premium98A",
+    "Fuel-PremiumDieselA",
     "Fuel-UnleadedPetrol",
     "General-ATM",
     "General-BBQGasAvailable",
@@ -84,9 +84,9 @@
       "CategoryLabel": "Fuel",
       "Facilities": [
         "AdBlue",
-        "Diesel",
         "Premium 95 A",
         "Premium 98 A",
+        "Premium Diesel A",
         "Unleaded Petrol"
       ]
     },

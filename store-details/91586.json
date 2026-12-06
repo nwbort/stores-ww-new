@@ -131,14 +131,7 @@
           "TradingHourForDisplay": "Sun: 0800-2200"
         }
       ],
-      "Facilities": [
-        "Bike Build",
-        "Direct to Boot",
-        "In-Store Layby",
-        "Party",
-        "Pick Up",
-        "Soda Stream Refill"
-      ],
+      "Facilities": [],
       "CategorisedFacilities": [],
       "NearbyPartners": null
     }

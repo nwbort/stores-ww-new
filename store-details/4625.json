@@ -18,8 +18,8 @@
   "TradingHours": [
     {
       "Day": "Today",
-      "OpenHour": "11:00 AM - 5:00 PM",
-      "TradingHourForDisplay": "Sun: 1100-1700"
+      "OpenHour": "8:00 AM - 6:00 PM",
+      "TradingHourForDisplay": "Sun: 0800-1800"
     },
     {
       "Day": "Tomorrow",
@@ -88,8 +88,8 @@
       "TradingHours": [
         {
           "Day": "Today",
-          "OpenHour": "11:00 AM - 5:00 PM",
-          "TradingHourForDisplay": "Sun: 1100-1700"
+          "OpenHour": "8:00 AM - 6:00 PM",
+          "TradingHourForDisplay": "Sun: 0800-1800"
         },
         {
           "Day": "Tomorrow",
@@ -108,8 +108,8 @@
         },
         {
           "Day": "Thursday",
-          "OpenHour": "8:00 AM - 9:00 PM",
-          "TradingHourForDisplay": "Thu: 0800-2100"
+          "OpenHour": "8:30 AM - 9:00 PM",
+          "TradingHourForDisplay": "Thu: 0830-2100"
         },
         {
           "Day": "Friday",
@@ -123,8 +123,8 @@
         },
         {
           "Day": "Sunday",
-          "OpenHour": "11:00 AM - 5:00 PM",
-          "TradingHourForDisplay": "Sun: 1100-1700"
+          "OpenHour": "8:00 AM - 6:00 PM",
+          "TradingHourForDisplay": "Sun: 0800-1800"
         }
       ],
       "Facilities": [

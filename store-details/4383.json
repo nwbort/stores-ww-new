@@ -53,8 +53,8 @@
     },
     {
       "Day": "Sunday",
-      "OpenHour": "Closed",
-      "TradingHourForDisplay": "Sun: Closed"
+      "OpenHour": "10:00 AM - 4:00 PM",
+      "TradingHourForDisplay": "Sun: 1000-1600"
     }
   ],
   "Facilities": [
